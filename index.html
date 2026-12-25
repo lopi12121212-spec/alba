@@ -65,7 +65,7 @@ footer{margin-top:18px;font-size:13.5px;line-height:1.6}footer a{color:inherit}
 <script>
 (()=>{'use strict';
 /* 계정을 만들면 여기에 아이디를 적는다. 비어 있으면 화면에 나오지 않는다. */
-const INSTAGRAM='';
+const INSTAGRAM='junyeong.makes';
 const MIN={2026:10320,2027:10700},WK=365/7/12,$=s=>document.querySelector(s),won=n=>Math.round(n).toLocaleString('ko-KR'),num=v=>+String(v).replace(/\D/g,'')||0;
 const st={y:new Date().getFullYear()<=2026?2026:2027,w:0,h:7,d:2};st.w=MIN[st.y];
 const calc=(w,h,d)=>{const t=h*d,s=Math.min(Math.min(h,8)*d,40),a=t*w,b=s>=15?s/40*8*w:0;return{t,s,a,b,c:a+b,m:(a+b)*WK}};
